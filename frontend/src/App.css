@@ -1,34 +1,68 @@
-.App-logo {
-    height: 40vmin;
-    pointer-events: none;
+/* Ding Tea Lilburn — global app styles */
+
+.App {
+  min-height: 100vh;
+  background-color: #fdfbf7;
+  color: #333333;
+  font-family: "Nunito", system-ui, sans-serif;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-    .App-logo {
-        animation: App-logo-spin infinite 20s linear;
-    }
+/* Reusable utility class for headings */
+.font-display {
+  font-family: "Outfit", sans-serif;
+  letter-spacing: -0.02em;
 }
 
-.App-header {
-    background-color: #0f0f10;
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    font-size: calc(10px + 2vmin);
-    color: white;
+.font-script {
+  font-family: "Caveat", cursive;
 }
 
-.App-link {
-    color: #61dafb;
+/* Soft section dividers (organic blob) */
+.blob-divider {
+  display: block;
+  width: 100%;
+  height: 80px;
 }
 
-@keyframes App-logo-spin {
-    from {
-        transform: rotate(0deg);
-    }
-    to {
-        transform: rotate(360deg);
-    }
+/* Smooth scroll for anchor jumps */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background: #ffd1dc;
+  color: #333333;
+}
+
+/* Soft scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #fdfbf7;
+}
+::-webkit-scrollbar-thumb {
+  background: #f5ebe1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ffd1dc;
+}
+
+/* Subtle floating animation for decorative blobs */
+@keyframes floaty {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-12px) rotate(2deg); }
+}
+.floaty {
+  animation: floaty 8s ease-in-out infinite;
+}
+@keyframes floaty-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-20px) rotate(-3deg); }
+}
+.floaty-slow {
+  animation: floaty-slow 11s ease-in-out infinite;
 }
