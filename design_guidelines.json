@@ -1,0 +1,85 @@
+{
+  "theme": "light",
+  "archetype": "3 (Pastel & Soft)",
+  "color_palette": {
+    "background_primary": "#FDFBF7",
+    "background_secondary": "#F5EBE1",
+    "primary_accent": "#FFDAB9",
+    "secondary_accent": "#FFD1DC",
+    "tertiary_accent": "#D0D9CD",
+    "text_primary": "#333333",
+    "text_secondary": "#5C5046",
+    "button_bg": "#FFD1DC",
+    "button_hover": "#FFB6C1",
+    "button_text": "#333333"
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Outfit, sans-serif",
+      "body": "Nunito, sans-serif",
+      "accent": "Caveat, cursive"
+    },
+    "scale": {
+      "h1": "text-5xl sm:text-6xl tracking-tight",
+      "h2": "text-4xl tracking-tight",
+      "h3": "text-2xl sm:text-3xl",
+      "h4": "text-xl font-semibold",
+      "body": "text-base sm:text-lg leading-relaxed",
+      "label": "text-sm uppercase tracking-widest font-semibold"
+    },
+    "guidelines": "Do not use Inter. Use 'Outfit' for a clean, aesthetic modern look with rounded edges. Use 'Nunito' for soft, readable body text. Use 'Caveat' sparingly for handwritten aesthetic accents (e.g., 'Sweet & Cozy' badges)."
+  },
+  "layout_and_spacing": {
+    "grid_system": "Use generous bento grids (gap-6 or gap-8). Break symmetry with offset columns. For the menu page, use a structured but airy layout.",
+    "spacing_scale": "Use large paddings: p-8, p-12, py-24 for sections to create breathing room.",
+    "border_radius": "Maximal roundness. Use rounded-3xl or rounded-full for cards, images, and buttons to reinforce the soft aesthetic.",
+    "shadows": "Very soft, ambient shadows. shadow-[0_8px_30px_rgb(0,0,0,0.04)]",
+    "surfaces": "Use flat colors from the pastel palette. Avoid heavy glassmorphism, instead opt for soft solid blocks. Use 1px subtle borders (border-black/5)."
+  },
+  "components_strategy": {
+    "navigation": "Sticky top navigation, backdrop-blur-md with bg-[#FDFBF7]/80. Pill-shaped active links using the accent colors.",
+    "buttons": "Pill-shaped (rounded-full), soft pastel background with dark text for contrast. Hover state should slightly lift (-translate-y-1) and deepen color.",
+    "cards": "Cards should have a warm beige (#F5EBE1) or cream background, rounded-3xl, with soft shadows. No harsh borders.",
+    "menu_section": "Categorized layout (Milk Teas, Fruit Teas, etc.). Each item should have clear typography, soft staggered lists, or a bento-style card grid.",
+    "footer": "Generous padding (py-20), warm beige background, large aesthetic typography for 'Let's Connect'. Includes store hours, address, and social links."
+  },
+  "interactions_and_motion": {
+    "hover_states": "Soft scaling (scale-105 for images) and gentle lift for cards/buttons.",
+    "entrance": "Fade in and slide up gracefully (Framer Motion). Staggered entrances for menu items and photo galleries.",
+    "micro_interactions": "Wiggle or bounce on icon hover. Use lucide-react icons with rounded, stroke-2 styling."
+  },
+  "media_assets": {
+    "hero_interior": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/0d41dfbc-5494-4ebd-a4b2-61dede56fcb9/images/3033dcf77a7fdc68e6f969b3f2490ed159f3d234a88001b23b12b418a7ba2c2c.png",
+      "description": "Aesthetic pastel sage and peach cafe interior, use for the main hero background or about page"
+    },
+    "boba_close_up": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/0d41dfbc-5494-4ebd-a4b2-61dede56fcb9/images/af18e3a54034452df61e1d4fd3e383f04a2f52feeb3857a6defe2f94269fcf52.png",
+      "description": "Macro shot of brown sugar boba milk tea, use for featured drink or highlight section"
+    },
+    "pastel_blobs": {
+      "url": "https://static.prod-images.emergentagent.com/jobs/0d41dfbc-5494-4ebd-a4b2-61dede56fcb9/images/c1ef766a790cc5b6dd4d86e13ba16eef2160868fc8c0b22c0ee57ac5e27598bd.png",
+      "description": "3D pastel organic shapes, use as floating decorative elements or background texture"
+    },
+    "boba_lifestyle_1": {
+      "url": "https://images.pexels.com/photos/6412836/pexels-photo-6412836.jpeg",
+      "description": "Hand holding iced milk tea, use for menu header or secondary feature"
+    },
+    "pastries_desserts": {
+      "url": "https://images.pexels.com/photos/31646078/pexels-photo-31646078.jpeg",
+      "description": "Bakery display for the Mozart bakery and Little Miss Sweets section"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Build a multi-page routing structure (Home, Menu, About, Reviews, Visit/Contact) using React Router.",
+    "Apply the pastel color palette globally via Tailwind config. Do NOT use dark backgrounds.",
+    "Ensure text contrast meets APCA/WCAG by using deep charcoal (#333333) or dark espresso (#5C5046) against pastel backgrounds.",
+    "Integrate 'Outfit' font for headings and 'Nunito' for body. Use Google Fonts.",
+    "Use Lucide-React for icons (wheelchair, map-pin, phone, clock, leaf).",
+    "In the Menu page, group items clearly: Milk Teas, Fruit Teas, Slushes, Tea Lattes, etc., with prices around $5-7.",
+    "Include a 'Google Reviews' section using a bento layout to showcase the 4.7-star rating and customer quotes (brown sugar milk tea, friendly staff, beautiful venue).",
+    "Always add 'data-testid' to interactive elements (e.g., data-testid='order-online-btn', data-testid='nav-menu-link').",
+    "Do not use Shadcn 'Card' for structural layout; use standard HTML divs with rounded-3xl and generous padding to achieve the customized soft aesthetic.",
+    "Install required dependencies: react-router-dom, framer-motion, lucide-react."
+  ]
+}
